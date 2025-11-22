@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+* {
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f2f6ff;
+}
+
+.container {
+  text-align: center;
+  margin-top: 80px;
+  background-color: #ffffff;
+  color: #0037A4;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 0 20px rgba(0, 55, 164, 0.2);
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.time {
+  font-size: 50px;
+  margin: 20px 0;
+  color: #001a66;
+}
+
+.buttons button,
+.control button {
+  background-color: #0037A4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0657e5;
+}
+
+.control {
+  margin-top: 20px;
+}
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
